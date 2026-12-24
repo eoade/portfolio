@@ -18,9 +18,10 @@ I'm an accounting graduate, educator, and data/AI builder—now building practic
 * [Neural Network Project](https://github.com/eoade/Neural-Network-Project) — Neural network experimentation and modeling
 * [COVID Data Analysis](https://github.com/eoade/COVID-data-analysis) — Exploratory and statistical COVID-19 dataset analysis
 * [Umbrella Recommendation](https://github.com/eoade/Umbrella-Recommendation) — Weather-based recommendation notebook
-* [Smart Irrigation Recommendation System](https://github.com/eoade/Smart-Irrigation-Recommendation) — Agricultural decision support and optimization *(verify exact repo slug if truncated)*
+* [Smart Irrigation Recommendation System](https://github.com/eoade/Smart-Irrigation-Recommendation-System) — Agricultural decision support and optimization
 * [Autonomous Maze Solver](https://github.com/eoade/Autonomous-Maze-Solver) — Interactive maze-solving simulation
 * [Lyrics Analyzer](https://github.com/eoade/lyrics-analyzer) — Word-frequency analyzer using Python and Matplotlib
+* [NearLink: Postcode Service Finder](https://github.com/eoade/nearlink-georoute)
 
 ## Currently Learning
 
