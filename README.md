@@ -29,5 +29,5 @@ I'm an accounting graduate, educator, and data/AI builder—now building practic
 
 ## Let's connect!
 
-[LinkedIn]((https://www.linkedin.com/in/emmanuel-adegoke-289bb0316?utm_source=share_via&utm_content=profile&utm_medium=member_android))
+[LinkedIn](https://www.linkedin.com/in/emmanuel-adegoke-289bb0316?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
